@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1407fe1c-2a1d-47f7-ad61-3cc3a189ecd1">
+  <producedTypes>
+    <refType typeId="fa60490f-f4a6-446b-a6f5-cebd41ca25fb" valueTypeId="5a91ed5f-e278-4b80-9031-bae128010ba6"/>
+    <listType typeId="717854c8-3734-4fae-84aa-fe7d949dacc7" valueTypeId="7da5e9ec-5e17-4fcd-905b-dee096495edc"/>
+    <managerType typeId="0245c4f4-1ed4-4c89-84c3-6d995a5b8b0b" valueTypeId="1db36783-81ad-421b-9b1d-b79083ef026c"/>
+  </producedTypes>
+  <name>СогЗ1_СтатусыСогласованияЗаказа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы согласования заказа</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="5a40ee1d-2dce-41a7-b178-10dd374b0cc8">
+    <name>НеСогласовано</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не согласовано</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7312d538-77b3-4226-afdd-1367b621a367">
+    <name>НаСогласовании</name>
+    <synonym>
+      <key>ru</key>
+      <value>На согласовании</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="458354b8-43da-40b5-88b8-a765470d4620">
+    <name>Согласовано</name>
+    <synonym>
+      <key>ru</key>
+      <value>Согласовано</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ab728c00-7bbb-4a84-a213-ca364f99e2ce">
+    <name>Отклонено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отклонено</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

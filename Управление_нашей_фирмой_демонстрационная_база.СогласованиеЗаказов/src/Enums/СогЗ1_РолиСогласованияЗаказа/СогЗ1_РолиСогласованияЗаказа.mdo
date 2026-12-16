@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="689b4e2a-7049-487c-8330-9c789b2aa179">
+  <producedTypes>
+    <refType typeId="aab3efd4-652f-41cb-b8f4-2ad83e2d1c05" valueTypeId="d0e6127c-ebe8-4e01-ba39-9a1d3b7f552b"/>
+    <listType typeId="e81208d3-2e22-4fed-93ca-c72c2a5faf80" valueTypeId="f30175ee-9490-415e-bacd-9b83ae7f458b"/>
+    <managerType typeId="2944827d-8b34-423b-b8bb-d4666ded5621" valueTypeId="fb9f2f43-7c80-40d3-8fd8-fae0cb22f3eb"/>
+  </producedTypes>
+  <name>СогЗ1_РолиСогласованияЗаказа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Роли согласования заказа</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="00a48f58-253c-4258-a80b-eede4a9dbd55">
+    <name>РуководительОтделаСнабжения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Руководитель отдела снабжения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="68e901c2-b750-47d4-b266-59e343816833">
+    <name>ФинансовыйДиректор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Финансовый директор</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="662e6b7b-3048-49cd-9a30-a6ed02869a83">
+    <name>Директор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Директор</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

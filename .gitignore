@@ -1,0 +1,12 @@
+# 1C:EDT build artifacts
+bin/
+build/
+*.dt
+*.cf
+*.cfe
+*.epf
+*.erf
+*.log
+
+# Eclipse workspace data
+.metadata/

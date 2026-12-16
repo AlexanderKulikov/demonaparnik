@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fa083ca2-1a50-48bb-9d42-50acf7dfdd98">
+  <name>СогЗ1_СогласованиеЗаказов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Согласование заказов (логика)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

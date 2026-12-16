@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b7f8e754-db3c-4112-9396-b4089997e222">
+  <name>СогЗ1_ПроведениеПриходнойНакладной</name>
+  <synonym>
+    <key>ru</key>
+    <value>Согласование заказа: ОбработкаПроведения приходной накладной</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ПриходнаяНакладная</types>
+  </source>
+  <event>Posting</event>
+  <handler>CommonModule.СогЗ1_СогласованиеЗаказов.ОбработкаПроведенияПриходнойНакладной</handler>
+</mdclass:EventSubscription>

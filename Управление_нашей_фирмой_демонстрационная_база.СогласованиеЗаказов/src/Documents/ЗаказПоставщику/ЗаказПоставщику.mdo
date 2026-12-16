@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="238fa934-7999-424f-a4ef-69146dc6bccd" extendedConfigurationObject="17c81574-ebf5-4789-b027-c111587907d1">
+  <producedTypes>
+    <objectType typeId="69edf95a-9a66-4b2d-b711-dcb4f1e0cf27" valueTypeId="28c77fa5-6a18-4b3a-b21b-7df9ad1fd3eb"/>
+    <refType typeId="0b3abb65-e109-458e-bfce-395de79de1af" valueTypeId="5f76f649-12d1-4d05-ae55-fafe136cb8b4"/>
+    <selectionType typeId="fa37ec9e-61a9-4849-a7fa-b35388926f8c" valueTypeId="7b654ca9-5900-45f0-b581-295753c2ae91"/>
+    <listType typeId="3efebcb2-80f4-4283-9bc8-0bd3e7d91112" valueTypeId="c6245a06-4840-4792-8cd8-467e4e55b973"/>
+    <managerType typeId="47935007-fc4b-4541-9898-4d750dfba1ec" valueTypeId="ae8733ef-e8bd-4636-b4e9-6a99bf3ef903"/>
+  </producedTypes>
+  <name>ЗаказПоставщику</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <synonym>Extended</synonym>
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Document>

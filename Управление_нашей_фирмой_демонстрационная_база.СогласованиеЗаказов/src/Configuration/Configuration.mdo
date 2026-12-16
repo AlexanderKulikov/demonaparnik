@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ea12f9ba-92e2-4f8a-ab4b-8eeab7dcd95d">
+  <name>СогласованиеЗаказов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Согласование заказов</value>
+  </synonym>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension">
+    <defaultRunMode>Checked</defaultRunMode>
+    <usePurposes>Checked</usePurposes>
+    <managedApplicationModule>Extended</managedApplicationModule>
+    <commandInterface>Extended</commandInterface>
+    <mainSectionCommandInterface>Extended</mainSectionCommandInterface>
+    <defaultLanguage>Checked</defaultLanguage>
+    <interfaceCompatibilityMode>Checked</interfaceCompatibilityMode>
+    <compatibilityMode>Checked</compatibilityMode>
+    <defaultRoles>Extended</defaultRoles>
+  </extension>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="4512367d-7592-498f-9725-ea217fecc564"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="a1eafb07-94cf-4dd6-83fa-13f57d1273fe"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="3be0ea46-f487-4861-ac54-cf83c18d12d3"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="8403ab98-7e8a-4509-a9e1-a2e138c0e8f9"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="12e21b3d-38ef-4dd0-9f65-e3ec6ca11f2c"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="a5dbdbee-eba1-4bc3-b718-4567555a99b9"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="cd274762-07ce-41cd-8d3c-0cc59ccc7f34"/>
+  <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
+  <namePrefix>СогЗ1_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.5.1</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>Customization</configurationExtensionPurpose>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.СогЗ1_ОсновнаяРоль</defaultRoles>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <interfaceCompatibilityMode>TaxiEnableVersion8_5</interfaceCompatibilityMode>
+  <compatibilityMode>8.5.1</compatibilityMode>
+  <languages uuid="778bf4e4-c085-44c9-abe1-aad09db8bc3a" extendedConfigurationObject="af1b61ff-d1b9-4053-ad85-8259b6626adc">
+    <name>Русский</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:LanguageExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <languageCode>Checked</languageCode>
+    </extension>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.СогЗ1_СогласованиеЗаказов</subsystems>
+  <roles>Role.СогЗ1_ОсновнаяРоль</roles>
+  <commonModules>CommonModule.СогЗ1_СогласованиеЗаказов</commonModules>
+  <eventSubscriptions>EventSubscription.СогЗ1_ПриЗаписиЗаказаПоставщику</eventSubscriptions>
+  <eventSubscriptions>EventSubscription.СогЗ1_ПроведениеЗаказаПоставщику</eventSubscriptions>
+  <eventSubscriptions>EventSubscription.СогЗ1_ПроведениеПриходнойНакладной</eventSubscriptions>
+  <catalogs>Catalog.Контрагенты</catalogs>
+  <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.Организации</catalogs>
+  <catalogs>Catalog.Пользователи</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.ХарактеристикиНоменклатуры</catalogs>
+  <documents>Document.ЗаказПоставщику</documents>
+  <documents>Document.ПриходнаяНакладная</documents>
+  <documents>Document.СогЗ1_СогласованиеЗаказа</documents>
+  <enums>Enum.СогЗ1_РолиСогласованияЗаказа</enums>
+  <enums>Enum.СогЗ1_СтатусыСогласованияЗаказа</enums>
+  <informationRegisters>InformationRegister.СогЗ1_ПорогиСогласованияЗаказов</informationRegisters>
+</mdclass:Configuration>

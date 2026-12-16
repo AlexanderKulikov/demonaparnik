@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="26c2c293-c0c6-444f-a4a9-896f990a216c" extendedConfigurationObject="bfd8a708-f45e-44e7-bcd0-d6d6b985ef12">
+  <producedTypes>
+    <objectType typeId="d1323e97-e3af-4157-82b4-52fe86b49820" valueTypeId="babe621e-cb31-4f58-9731-5a3387cb37bc"/>
+    <refType typeId="5d493d6f-c47d-40c2-8d45-9905e0647008" valueTypeId="d6732352-5148-438d-842f-a1240c8fdfc6"/>
+    <selectionType typeId="2291580a-e9d5-4ce6-97c8-9b6b86423e48" valueTypeId="2724c211-7628-4252-b927-9d9ecca02e92"/>
+    <listType typeId="ff4752c4-1372-40e2-b493-ed890c67e4eb" valueTypeId="22f49ad8-df31-41e8-a1ca-8a843aabfd0f"/>
+    <managerType typeId="b115791a-957a-4a7f-b497-f4954f3314c6" valueTypeId="e02a0227-251f-4ddf-9a9b-eec1dfe5b7dc"/>
+  </producedTypes>
+  <name>ПриходнаяНакладная</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Document>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dabf1ab9-eda8-43b6-9c5b-29d9645e9b29">
+  <name>СогЗ1_ПриЗаписиЗаказаПоставщику</name>
+  <synonym>
+    <key>ru</key>
+    <value>Согласование заказа поставщику: ПриЗаписи</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ЗаказПоставщику</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.СогЗ1_СогласованиеЗаказов.ПриЗаписиЗаказаПоставщику</handler>
+</mdclass:EventSubscription>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="61282dd2-a149-4d5f-980a-ebed828a6961" extendedConfigurationObject="d31edcfb-c254-4df6-813c-45d97556c9a4">
+  <producedTypes>
+    <objectType typeId="aebc4b4c-24cc-42fd-a818-8076d725055f" valueTypeId="aa2b8642-a221-48a7-a684-4ce8609744f6"/>
+    <refType typeId="95e7abf4-7673-447d-833a-24ba84788798" valueTypeId="d0f1b33a-409b-49b7-95ba-4b3ad8c9faa6"/>
+    <selectionType typeId="052c3ad0-0823-4f44-845c-fb5c018f2a43" valueTypeId="4cc00812-a04f-4c73-8ec2-77f301abbdb0"/>
+    <listType typeId="6dd05ed5-72b6-413b-8457-0bc3d58e3de7" valueTypeId="03aee7cc-e16a-4af4-9119-8af2de102106"/>
+    <managerType typeId="eaaf24d6-496a-4537-8ca6-4e427c555a82" valueTypeId="964240d7-4608-44aa-a084-b38f4672656a"/>
+  </producedTypes>
+  <name>Контрагенты</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <useStandardCommands>true</useStandardCommands>
+  <checkUnique>true</checkUnique>
+</mdclass:Catalog>

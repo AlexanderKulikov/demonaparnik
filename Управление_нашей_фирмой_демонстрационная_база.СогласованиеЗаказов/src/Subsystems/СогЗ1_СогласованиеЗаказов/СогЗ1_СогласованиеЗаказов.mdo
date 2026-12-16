@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="31c832c2-1927-4774-8e57-7d6fc300a300">
+  <name>СогЗ1_СогласованиеЗаказов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Согласование заказов</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.СогЗ1_СогласованиеЗаказа</content>
+  <content>InformationRegister.СогЗ1_ПорогиСогласованияЗаказов</content>
+</mdclass:Subsystem>
