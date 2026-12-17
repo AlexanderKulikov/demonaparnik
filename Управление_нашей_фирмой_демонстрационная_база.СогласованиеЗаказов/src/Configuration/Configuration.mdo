@@ -44,12 +44,15 @@
     </extension>
     <languageCode>ru</languageCode>
   </languages>
-  <subsystems>Subsystem.СогЗ1_СогласованиеЗаказов</subsystems>
+  <subsystems>Subsystem.СогЗ1_Согласование</subsystems>
   <roles>Role.СогЗ1_ОсновнаяРоль</roles>
+  <commonModules>CommonModule.СогЗ1_YandexGPT</commonModules>
   <commonModules>CommonModule.СогЗ1_СогласованиеЗаказов</commonModules>
   <eventSubscriptions>EventSubscription.СогЗ1_ПриЗаписиЗаказаПоставщику</eventSubscriptions>
   <eventSubscriptions>EventSubscription.СогЗ1_ПроведениеЗаказаПоставщику</eventSubscriptions>
   <eventSubscriptions>EventSubscription.СогЗ1_ПроведениеПриходнойНакладной</eventSubscriptions>
+  <constants>Constant.СогЗ1_КаталогYandexGPT</constants>
+  <constants>Constant.СогЗ1_МодельYandexGPT</constants>
   <catalogs>Catalog.Контрагенты</catalogs>
   <catalogs>Catalog.Номенклатура</catalogs>
   <catalogs>Catalog.Организации</catalogs>
@@ -61,5 +64,6 @@
   <documents>Document.СогЗ1_СогласованиеЗаказа</documents>
   <enums>Enum.СогЗ1_РолиСогласованияЗаказа</enums>
   <enums>Enum.СогЗ1_СтатусыСогласованияЗаказа</enums>
+  <dataProcessors>DataProcessor.СогЗ1_НастройкиYandexGPT</dataProcessors>
   <informationRegisters>InformationRegister.СогЗ1_ПорогиСогласованияЗаказов</informationRegisters>
 </mdclass:Configuration>

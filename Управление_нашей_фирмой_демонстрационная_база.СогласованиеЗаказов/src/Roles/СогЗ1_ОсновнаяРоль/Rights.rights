@@ -53,4 +53,33 @@
 			<value>true</value>
 		</right>
 	</object>
+	<object>
+		<name>DataProcessor.СогЗ1_НастройкиYandexGPT</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Constant.СогЗ1_КаталогYandexGPT</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Constant.СогЗ1_МодельYandexGPT</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
 </Rights>

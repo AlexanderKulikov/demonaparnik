@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f3edbf06-116f-490d-a4f1-181f92247ebc">
+  <producedTypes>
+    <objectType typeId="8132fca9-e4bf-4028-b756-865608933623" valueTypeId="051ec6ec-f75a-4733-8d67-7aff77f3c7ce"/>
+    <managerType typeId="c8b064b7-a576-454c-8749-77a644b8d38d" valueTypeId="ddc3ac4a-1635-4699-ac4e-e12b8760894e"/>
+  </producedTypes>
+  <name>СогЗ1_НастройкиYandexGPT</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки YandexGPT</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.СогЗ1_НастройкиYandexGPT.Form.Форма</defaultForm>
+  <forms uuid="3c9d8acd-edf4-4a18-ba58-4bc64f577e2d">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки YandexGPT</value>
+    </synonym>
+  </forms>
+</mdclass:DataProcessor>

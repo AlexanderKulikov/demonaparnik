@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1992b96d-a586-4328-82ba-38f3521b0061">
+  <producedTypes>
+    <managerType typeId="2ce31ccf-1d24-42fc-9688-3ecfe3784edb" valueTypeId="704c1702-7acb-484d-9df4-31a3d47a6aaf"/>
+    <valueManagerType typeId="57cf90bf-24cb-4975-ba21-c6caaee25ea0" valueTypeId="83dbf586-723f-48b6-bbbf-0e5a560ed10b"/>
+    <valueKeyType typeId="bf69846f-0a52-4911-9fd9-ab6f1187bc05" valueTypeId="2d805561-dce1-429e-93f4-e8390744d3d9"/>
+  </producedTypes>
+  <name>СогЗ1_МодельYandexGPT</name>
+  <synonym>
+    <key>ru</key>
+    <value>Модель YandexGPT</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>50</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>
